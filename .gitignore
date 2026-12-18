@@ -1,0 +1,11 @@
+node_modules/
+build/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.idea/
+.vscode/
+.env
+.env.*
+*.bak
